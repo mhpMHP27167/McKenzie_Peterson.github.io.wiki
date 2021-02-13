@@ -1,1 +1,1 @@
-Welcome to the McKenzie_Peterson_Studio.github.io wiki!
+Welcome to the McKenzie_Peterson.github.io wiki!
